@@ -1,4 +1,4 @@
-# Saroj Basnet — Personal Portfolio
+# Saroj Basnet - Personal Portfolio
 
 Personal portfolio website of **Saroj Basnet**, a mechanical engineer interested in experimental research, computational modeling, thermal systems, and vibration analysis.
 
